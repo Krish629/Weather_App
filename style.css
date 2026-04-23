@@ -1,0 +1,49 @@
+body {
+    background-color: gold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-size: cover;
+}    
+.card {
+    background-color: #00000090;
+    width: 500px;
+    height: 325px;
+    color: white;
+    border-radius: 45px;
+    border: none;
+    padding: 2em;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.search-bar {
+    text-align: end;
+    font-size: 20px;
+    border-radius: 45px;
+    border: none;
+    outline: none;
+    background-color: rgba(0, 30, 56, 0.445);
+    padding: 4px 42px;
+    width: 82%;
+    color: white;
+}
+
+.icon {
+    position: absolute;
+    margin-left: -18em;
+}
+
+.weather {
+    padding: 3px 24px;
+}
+
+.description{
+    text-transform: capitalize;
+}
